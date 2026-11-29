@@ -22,6 +22,7 @@
         "source": "https://github.com/ouitoulia/skenografia"
     },
     "require": {
+        "drupal/core": "^11",
         "drupal/bootstrap_italia": "^2.17",
         "drupal/easy_breadcrumb": "^2",
         "drupal/focal_point": ">=2",
