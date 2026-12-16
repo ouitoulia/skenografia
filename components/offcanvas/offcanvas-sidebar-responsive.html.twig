@@ -1,0 +1,27 @@
+{#
+  Single sidebar, inline from lg upwards. Pass content and a unique
+  offcanvas_id that remains stable when Views replaces the markup.
+#}
+{{ attach_library('skenografia/responsive-sidebar') }}
+{% set title = offcanvas_title|default('Filtri'|t) %}
+<section class="section bg-white border-top border-bottom d-lg-none">
+  <div class="d-flex justify-content-between align-items-center py-3">
+    <h2 class="h6 mb-0"><strong>{{ title }}</strong></h2>
+    <button class="btn btn-link" type="button" data-bs-toggle="offcanvas"
+            data-bs-target="#{{ offcanvas_id }}" aria-controls="{{ offcanvas_id }}"
+            aria-label="{{ title }}">
+      {% include '@bi-bcl/icon/icon.html.twig' with {name: offcanvas_icon|default('icon-filters')} %}
+    </button>
+  </div>
+</section>
+<div class="offcanvas-lg offcanvas-end js-responsive-sidebar" tabindex="-1" id="{{ offcanvas_id }}"
+     aria-labelledby="{{ offcanvas_id }}-label">
+  <div class="offcanvas-header">
+    <h2 class="offcanvas-title" id="{{ offcanvas_id }}-label">{{ title }}</h2>
+    <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas"
+            data-bs-target="#{{ offcanvas_id }}" aria-label="{{ 'Close'|t }}"></button>
+  </div>
+  <div class="offcanvas-body d-lg-block">
+    {{ content }}
+  </div>
+</div>

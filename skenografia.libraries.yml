@@ -103,3 +103,12 @@ ddev:
     http://project-name.ddev.site:8080/js/bootstrap-italia.min.js: { type: external, minified: true }
   dependencies:
     - core/drupal
+
+responsive-sidebar:
+  css:
+    component:
+      components/offcanvas/responsive-sidebar.css: {}
+  js:
+    components/offcanvas/responsive-sidebar.js: {}
+  dependencies:
+    - core/drupal
