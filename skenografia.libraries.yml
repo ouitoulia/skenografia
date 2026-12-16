@@ -32,9 +32,9 @@ toc:
     /libraries/ouitoulia-skenografia/js/toc_js_loader.min.js: { minified: true }
     #dist/js/toc_js_loader.min.js: { }
   dependencies:
-    - core/jquery
     - core/drupal
-    - toc_js/tocjs
+    - core/once
+    - toc_js/toc
 
 # Skenografia search-filters
 search-filters:
