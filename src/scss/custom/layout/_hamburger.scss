@@ -82,3 +82,8 @@ $hamburger-types: (
   //@extend .hamburger--spin-r;
   @extend .d-lg-none;
 }
+
+// Keep the mobile navigation wrapper clear of the linked school logo.
+.it-header-navbar-wrapper .custom-navbar-toggler {
+  margin-right: 0;
+}

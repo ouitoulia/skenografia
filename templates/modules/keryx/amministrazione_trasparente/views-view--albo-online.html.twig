@@ -62,6 +62,9 @@
 
   {{ attachment_before }}
 
+  {% set filters_id = 'filtri-' ~ dom_id %}
+  {% include '@skenografia_components/offcanvas/offcanvas-sidebar-toggle.html.twig' with {offcanvas_id: filters_id} %}
+
   <section class="bg-gray-light">
     <div class="container">
       <div class="row variable-gutters">
@@ -76,7 +79,8 @@
             </aside>
           {% endset %}
           {% include '@skenografia_components/offcanvas/offcanvas-sidebar-responsive.html.twig' with {
-            offcanvas_id: 'filtri-' ~ dom_id,
+            offcanvas_id: filters_id,
+            external_toggle: true,
             content: filters,
           } only %}
         </div>

@@ -27,7 +27,7 @@
   {% set _offcanvas_id = offcanvas_id|default('sidebar-mobile-'~random()) %}
   {% set _offcanvas_icon = offcanvas_icon|default('icon-filters') %}
 
-  <div class="offcanvas offcanvas-end d-md-block" tabindex="-1" id="{{ _offcanvas_id }}" aria-labelledby="{{ _offcanvas_id }}-label">
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="{{ _offcanvas_id }}" aria-labelledby="{{ _offcanvas_id }}-label">
     <div class="offcanvas-header">
       <h2 class="offcanvas-title" id="{{ _offcanvas_id }}-label">{{ _offcanvas_title }}</h2>
       <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>

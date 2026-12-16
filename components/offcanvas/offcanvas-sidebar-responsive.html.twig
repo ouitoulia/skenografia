@@ -4,16 +4,9 @@
 #}
 {{ attach_library('skenografia/responsive-sidebar') }}
 {% set title = offcanvas_title|default('Filtri'|t) %}
-<section class="section bg-white border-top border-bottom d-lg-none">
-  <div class="d-flex justify-content-between align-items-center py-3">
-    <h2 class="h6 mb-0"><strong>{{ title }}</strong></h2>
-    <button class="btn btn-link" type="button" data-bs-toggle="offcanvas"
-            data-bs-target="#{{ offcanvas_id }}" aria-controls="{{ offcanvas_id }}"
-            aria-label="{{ title }}">
-      {% include '@bi-bcl/icon/icon.html.twig' with {name: offcanvas_icon|default('icon-filters')} %}
-    </button>
-  </div>
-</section>
+{% if not external_toggle|default(false) %}
+  {% include '@skenografia_components/offcanvas/offcanvas-sidebar-toggle.html.twig' %}
+{% endif %}
 <div class="offcanvas-lg offcanvas-end js-responsive-sidebar" tabindex="-1" id="{{ offcanvas_id }}"
      aria-labelledby="{{ offcanvas_id }}-label">
   <div class="offcanvas-header">

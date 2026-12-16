@@ -3,3 +3,10 @@
 .bg-white-left:has(> .js-responsive-sidebar:is(.showing, .show, .hiding)) {
   z-index: 10001;
 }
+
+/* The desktop sticky offset must not push filters down inside the panel. */
+@media (max-width: 991.98px) {
+  .js-responsive-sidebar .affix-top {
+    position: static;
+  }
+}
