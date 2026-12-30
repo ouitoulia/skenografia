@@ -8,7 +8,6 @@
 ![Libraries.io dependency status for latest release](https://img.shields.io/github/package-json/dependency-version/ouitoulia/skenografia/bootstrap-italia?style=for-the-badge&logo=github)
 
 ![Packagist Downloads](https://img.shields.io/packagist/dt/ouitoulia/skenografia?style=for-the-badge&label=Composer%20DOWNLOADS)
-![NPM Downloads](https://img.shields.io/npm/dt/%40ouitoulia%2Fskenografia?style=for-the-badge&label=NPM%20DOWNLOADS&logo=npm)
 
 
 Skenografia è un sub-theme drupal, basato su [bootstrap_italia](https://drupal.org/project/bootstrap_italia), progettato
@@ -55,24 +54,14 @@ gestibile e riusabile.
 ![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/ouitoulia/skenografia?sort=semver)
 ![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/ouitoulia/skenografia/create-release.yml)
 ![Packagist Downloads](https://img.shields.io/packagist/dt/ouitoulia/skenografia?label=Composer%20downloads)
-![NPM Downloads](https://img.shields.io/npm/dt/%40ouitoulia%2Fskenografia?label=NPM%20downloads&logo=npm)
 
-I sorgenti SCSS e JavaScript vengono caricati automaticamente
-su npm per agevolare il riutilizzo e la personalizzazione
-da parte degli sviluppatori. Inoltre attraverso l'uso delle GitHub Actions,
-le librerie vengono automaticamente compilate e distribuite su diverse CDN
-in modo che siano già pronte per la produzione.
+A ogni rilascio, GitHub Actions compila i file CSS e JavaScript e allega
+`skenografia.zip` alla [release del tema](https://github.com/ouitoulia/skenografia/releases).
+Composer usa `composer.libraries.json` per installare l'archivio della versione
+corrispondente tramite il pacchetto `ouitoulia/skenografia-dist`.
 
-- https://github.com/ouitoulia/skenografia/releases/latest
-(build produzione e sorgenti tema)
-- https://www.npmjs.com/package/@ouitoulia/skenografia
-(sorgenti scss e js)
-- https://www.jsdelivr.com/package/npm/@ouitoulia/skenografia
-(build produzione)
-- https://classic.yarnpkg.com/en/package/@ouitoulia/skenografia
-(build produzione)
-- https://unpkg.com/browse/@ouitoulia/skenografia@2.5.0/
-(sorgenti scss e js e build produzione)
+Per compilare i sorgenti in locale, esegui `npm install` e poi
+`npm run build:prod` dalla radice del tema. Troverai i file compilati in `dist/`.
 
 ## Issue
 Le issue vengono gestite nel repository principale del progetto:

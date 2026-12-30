@@ -7,7 +7,7 @@
   "engines": {
     "node": ">=v20.0.0"
   },
-  "private": false,
+  "private": true,
   "scripts": {
     "test": "npm run test-htmlprofiler",
     "build:dev": "cross-env NODE_ENV=development webpack --progress --config ./webpack.dev.js",
